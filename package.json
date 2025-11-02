@@ -1,0 +1,22 @@
+{
+  "name": "httpsnodejs",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --watch index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kumar1245/httpsNodejs.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Kumar1245/httpsNodejs/issues"
+  },
+  "homepage": "https://github.com/Kumar1245/httpsNodejs#readme",
+  "description": "",
+  "dependencies": {
+    "@types/node": "^24.9.2"
+  }
+}
